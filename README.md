@@ -26,6 +26,28 @@ Pre-compiled 1MB native Apple HomeKit 4-channel momentary (inching) firmware bin
 
 ---
 
+## 🔌 硬體接線與腳位參考 (Wiring & Pinout)
+
+### 1. 繼電器模組與遙控器按鍵並聯（COM / NO / NC）
+
+- **COM（Common・共用端）：** 開關的公共端。
+- **NO（Normally Open・常開端）：** 繼電器未通電吸合時，與 `COM` 是「斷開」的；觸發點動吸合時才導通。
+- **NC（Normally Closed・常閉端）：** 繼電器未通電吸合時，與 `COM` 是「導通」的。
+
+<p align="center">
+  <img src="./relay-remote-wiring.jpg" width="420" alt="繼電器模組與遙控器按鍵接線圖">
+</p>
+
+### 2. ESP-01S 腳位定義與重置按鈕（GND + GPIO2）
+
+- 外接重置按鈕建議接在 **`GND` 與 `GPIO2`**（長按約 10 秒可清除設定並重新進入熱點配網模式）。
+
+<p align="center">
+  <img src="./esp01s-reset-pinout.jpg" width="420" alt="ESP-01S 腳位與重置按鈕接線圖">
+</p>
+
+---
+
 ## ⚡ 燒錄方式 (How to Flash)
 
 ### 方法一：使用 ESPHome Web 網頁版燒錄（最簡單，免安裝程式）
