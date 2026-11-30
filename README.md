@@ -33,7 +33,7 @@ Pre-compiled 1MB native Apple HomeKit 4-channel momentary (inching) firmware bin
 推薦搭配 **CP2102 晶片款 ESP-01/01S 專用 USB 固件燒錄下載器**（內建自動下載電路，**免焊線、免短接 `GPIO0`、免按按鍵**即可自動進入燒錄模式）：
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/56fce27b-89cc-4b3b-8e4c-4be9cf377c24" width="350" alt="ESP-01S 專用自動下載燒錄器">
+  <img src="https://github.com/user-attachments/assets/56fce27b-80cc-4b3b-8e4c-4be9cf377c24" width="350" alt="ESP-01S 專用自動下載燒錄器">
 </p>
 
 1. **下載韌體檔：** 點擊本儲存庫中的 `esp01s-homekit-4ch-inching.bin` 並下載至電腦。
@@ -56,6 +56,3 @@ Pre-compiled 1MB native Apple HomeKit 4-channel momentary (inching) firmware bin
 
 ```bash
 esptool --port /dev/cu.usbserial-XXXX --baud 115200 write-flash 0x0 esp01s-homekit-4ch-inching.bin
-
-<img width="2966" height="1408" alt="Gemini_Generated_Image_9pajf19pajf19paj" src="https://github.com/user-attachments/assets/56fce27b-89cc-4b3b-8e4c-4be9ef377c24" />
-
