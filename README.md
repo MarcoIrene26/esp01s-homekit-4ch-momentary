@@ -35,7 +35,7 @@ Pre-compiled 1MB native Apple HomeKit 4-channel momentary (inching) firmware bin
 - **NC（Normally Closed・常閉端）：** 繼電器未通電吸合時，與 `COM` 是「導通」的。
 
 <p align="center">
-  <img src="./relay-remote-wiring.jpg" width="420" alt="繼電器模組與遙控器按鍵接線圖">
+  <img src="./Gemini_Generated_Image_8fptjf8fptjf8fpt.jpeg" width="420" alt="繼電器模組與遙控器按鍵接線圖">
 </p>
 
 ### 2. ESP-01S 腳位定義與重置按鈕（GND + GPIO2）
@@ -43,7 +43,7 @@ Pre-compiled 1MB native Apple HomeKit 4-channel momentary (inching) firmware bin
 - 外接重置按鈕建議接在 **`GND` 與 `GPIO2`**（長按約 10 秒可清除設定並重新進入熱點配網模式）。
 
 <p align="center">
-  <img src="./esp01s-reset-pinout.jpg" width="420" alt="ESP-01S 腳位與重置按鈕接線圖">
+  <img src="./Gemini_Generated_Image_s3it00s3it00s3it.jpeg" width="420" alt="ESP-01S 腳位與重置按鈕接線圖">
 </p>
 
 ---
