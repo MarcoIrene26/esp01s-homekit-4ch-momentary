@@ -90,6 +90,8 @@ Pre-compiled 1MB HomeKit-compatible 4-channel momentary (inching) DIY firmware b
 ```bash
 esptool --port /dev/cu.usbserial-XXXX --baud 115200 write-flash 0x0 esp01s-homekit-4ch-inching.bin
 
+
+
 📱 首次配對與維護說明 (Setup & Reset)
 
 啟動與配網： 將燒錄完成的 ESP-01S 插回 4 路繼電器底板上電。使用手機搜尋並連上裝置發出的設定用 Wi-Fi 熱點（熱點密碼：15201314），依網頁提示輸入家中 2.4GHz Wi-Fi 帳號與密碼。
