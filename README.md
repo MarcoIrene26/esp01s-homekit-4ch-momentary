@@ -1,14 +1,15 @@
 # esp01s-homekit-4ch-momentary
 
-Pre-compiled 1MB native Apple HomeKit 4-channel momentary (inching) firmware binary for **ESP-01S (ESP8266EX)** — ideal for converting traditional garage door or rolling shutter remotes into smart HomeKit controllers without touching high-voltage wiring.
+Pre-compiled 1MB HomeKit-compatible 4-channel momentary (inching) DIY firmware binary for **ESP-01S (ESP8266EX)** — ideal for converting traditional garage door or rolling shutter remotes into smart controllers without touching high-voltage wiring.
 
-專為 **ESP-01S (ESP8266EX)** 編譯的原生 Apple HomeKit 4 路點動（寸動／瞬動）韌體備份檔。無需改動傳統捲門主機的高壓線路，只需搭配 4 路繼電器模組與備用遙控器，即可無痛接入蘋果「家庭」App，支援「嘿 Siri」語音控制與返家自動觸發！
+專為 **ESP-01S (ESP8266EX)** 編譯的 DIY 4 路點動（寸動／瞬動）韌體備份檔，相容於 Apple HomeKit 生態。無需改動傳統捲門主機的高壓線路，只需搭配 4 路繼電器模組與備用遙控器，即可無痛接入蘋果「家庭」App，支援「嘿 Siri」語音控制與返家自動觸發！
 
 ---
 
 ## ✨ 應用特色與設計亮點 (Features & Highlights)
 
-- **原生接入 Apple HomeKit：** 免額外架設 Homebridge 或 Home Assistant 橋接器，刷入韌體並連網後即可直接加入 iPhone / iPad「家庭」App。
+- **相容 Apple 家庭 App：** 免額外架設 Homebridge 或 Home Assistant 橋接器，刷入韌體並連網後即可直接加入 iPhone / iPad「家庭」App。
+- **內建本地網頁管理後台：** 支援透過區網瀏覽器進入設定頁面，可自由微調點動觸發時間（預設 `250 ms`），並提供一鍵重置 HomeKit 配對或全機恢復出廠功能。
 - **安全免改高壓主機：** 透過繼電器模擬實體按鍵觸發（點動模式），直接並聯控制原廠／副廠遙控器發射訊號，施工安全又穩定。
 - **完整 4 路獨立點動控制：** 預設對應捲門遙控器常見四鍵功能（**上、下、停、鎖**），亦可自由應用於電子鎖、鐵捲門或電腦開機鍵改裝。
 - **相容實體按鍵與狀態重置：** 支援外接實體按鈕並聯操作（沒帶手機也能一鍵按壓），並支援長按重置腳位進入配網熱點模式，方便日後維護。
@@ -23,6 +24,16 @@ Pre-compiled 1MB native Apple HomeKit 4-channel momentary (inching) firmware bin
 - **燒錄起始位址 (Flash Address):** `0x0`（全區完整映像檔，單檔直接寫入即可）
 - **配網熱點密碼 (AP Password):** `15201314`
 - **HomeKit 配對碼 (Setup Code):** `152-01-314` (`15201314`)
+
+---
+
+## 🖥️ 家庭 App 操作與網頁後台 (HomeKit & Web UI)
+
+刷入韌體並連網後，除了可直接於 iPhone「家庭」App 控制 4 路點動開關外，亦可透過裝置的本地網頁後台調整點動觸發時間（預設 `250 ms`）或執行重置：
+
+<p align="center">
+  <img src="./webui-homekit-demo.jpg" width="600" alt="Apple 家庭 App 與 4 路點動開關管理後台">
+</p>
 
 ---
 
